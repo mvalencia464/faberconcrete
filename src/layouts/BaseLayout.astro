@@ -51,7 +51,7 @@ const canonicalUrl = new URL(canonicalPath, SITE.url).toString();
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
-    <meta property="og:image" content="https://media.stokeleads.com/faberconcrete/concrete-crew-finishing-driveway.avif" />
+    <meta property="og:image" content={SITE.heroImage.url} />
 
     <Schema faqs={faqs} breadcrumbs={breadcrumbs} howTo={howTo} serviceName={serviceName} />
   </head>

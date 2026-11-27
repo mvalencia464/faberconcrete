@@ -19,7 +19,7 @@ const graph: Record<string, unknown>[] = [
     url: SITE.url,
     telephone: SITE.phone,
     logo: new URL(SITE.logos.wordmark, SITE.url).toString(),
-    image: 'https://media.stokeleads.com/faberconcrete/concrete-crew-finishing-driveway.avif',
+    image: SITE.heroImage.url,
     founder: {
       '@type': 'Person',
       name: SITE.ownerName,

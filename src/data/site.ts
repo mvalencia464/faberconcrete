@@ -89,6 +89,10 @@ export const SITE = {
     svg: '/logo.svg',
     ownerPlaceholder: '/placeholders/logo.svg'
   },
+  heroImage: {
+    url: 'https://media.stokeleads.com/faberconcrete/faber-concrete-hero-driveway.avif',
+    alt: 'A finished concrete driveway in front of a brick home in Metro Detroit.'
+  },
   methodInfographic: {
     url: '/faber-concrete-methodology.webp',
     alt: 'Faber Concrete methodology infographic: site prep and grade, compacted 21AA, forms and rebar, a five-inch slab, smooth finish, cure and seal, and control joints. Six inches on the approach.',
