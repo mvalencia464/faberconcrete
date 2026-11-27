@@ -59,22 +59,39 @@ const countyCards = [
             </div>
           </div>
           */}
-          <div class="grid grid-cols-2 sm:grid-cols-4 gap-x-4 gap-y-5 max-w-2xl">
-            <a href="/reviews" class="flex flex-col gap-1.5 hover:text-gold">
-              <span class="text-gold text-lg leading-none tracking-tight">★★★★★</span>
-              <span class="text-sm text-white/85"><strong class="text-white">5.0</strong> Rating (5 Reviews)</span>
+          <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-[13px] leading-snug max-w-2xl">
+            <a href="/reviews" class="flex items-center gap-2 hover:text-gold">
+              <span class="text-gold text-sm leading-none shrink-0">★★★★★</span>
+              <span class="text-white/85"><strong class="text-white">5.0</strong> Rating<br />(5 Reviews)</span>
             </a>
-            <div class="flex flex-col gap-1.5">
-              <svg class="w-6 h-6 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2" /><line x1="16" y1="2" x2="16" y2="6" /><line x1="8" y1="2" x2="8" y2="6" /><line x1="3" y1="10" x2="21" y2="10" /></svg>
-              <span class="text-sm text-white/85">April &amp; May<br />booking up fast!</span>
+            <div class="flex items-center gap-2">
+              <svg class="w-5 h-5 text-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2" /><line x1="16" y1="2" x2="16" y2="6" /><line x1="8" y1="2" x2="8" y2="6" /><line x1="3" y1="10" x2="21" y2="10" /></svg>
+              <span class="text-white/85">April &amp; May<br />booking up fast!</span>
             </div>
-            <div class="flex flex-col gap-1.5">
-              <svg class="w-6 h-6 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M8 12.5l2.5 2.5L16 9.5" /></svg>
-              <span class="text-sm text-white/85">Written contract<br />before forming</span>
+            <div class="flex items-center gap-2">
+              <svg class="w-5 h-5 text-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M8 12.5l2.5 2.5L16 9.5" /></svg>
+              <span class="text-white/85">Written contract<br />before forming</span>
             </div>
-            <div class="flex flex-col gap-1">
-              <span class="font-signature text-gold text-3xl leading-none">Matt Faber</span>
-              <span class="text-sm text-white/90 italic">“Five inches. Every time.”</span>
+            <div class="flex items-center gap-2">
+              <svg class="h-7 w-auto text-gold shrink-0" viewBox="0 0 600 220" fill="none" aria-label="Matt Faber signature" role="img">
+                <defs>
+                  <filter id="ink-bleed" x="-5%" y="-5%" width="110%" height="110%">
+                    <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" result="noise" />
+                    <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.2" xChannelSelector="R" yChannelSelector="G" />
+                  </filter>
+                </defs>
+                <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" filter="url(#ink-bleed)">
+                  <path stroke-width="7" d="M 42,135 C 48,125 65,65 78,42 C 81,37 83,45 81,58 C 78,78 73,102 74,108 C 75,112 95,62 112,46 C 116,42 118,48 115,62 C 109,88 102,115 104,124" />
+                  <path stroke-width="5.6" d="M 104,124 C 112,112 126,102 134,104 C 138,105 136,116 128,122 C 121,127 115,123 118,115 C 122,107 132,104 136,108 C 139,112 136,121 141,122 C 148,123 162,92 174,62 C 176,57 173,68 167,92 C 162,110 161,121 167,122 C 175,123 190,90 202,60 C 204,55 201,67 195,92 C 190,111 190,122 198,121 C 208,120 222,111 232,105" />
+                  <path stroke-width="5" d="M 152,85 C 178,81 206,77 228,76" />
+                  <path stroke-width="7" d="M 278,45 C 272,72 262,118 253,146 C 249,158 242,162 238,156" />
+                  <path stroke-width="6.4" d="M 256,52 C 276,44 308,38 334,39 C 340,39 336,44 328,47" />
+                  <path stroke-width="5.4" d="M 254,94 C 272,91 294,88 308,88" />
+                  <path stroke-width="5.6" d="M 284,114 C 292,104 304,99 310,102 C 314,104 310,115 301,120 C 294,124 289,119 293,111 C 297,104 306,102 310,106 C 312,110 310,119 315,120 C 323,121 342,84 352,54 C 355,46 350,48 345,62 C 338,84 333,109 336,118 C 339,125 352,120 356,110 C 359,103 353,99 348,103 C 344,107 347,114 356,114 C 366,114 378,107 382,101 C 385,96 379,94 374,99 C 369,105 370,117 379,118 C 388,119 398,109 405,101 C 408,98 411,100 410,105 C 408,112 409,117 416,117 C 428,117 458,108 492,102" />
+                  <path stroke-width="4.8" d="M 115,154 C 205,142 335,132 468,131 C 478,131 472,135 452,138 C 385,146 310,154 265,160" />
+                </g>
+              </svg>
+              <span class="text-white/90 italic">“Five inches.<br />Every time.”</span>
             </div>
           </div>
           <div class="rounded-2xl overflow-hidden border border-white/15 bg-black/40 shadow-2xl">
