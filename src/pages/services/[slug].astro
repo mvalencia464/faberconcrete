@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import EstimateForm from '../../components/EstimateForm.astro';
 import { SITE, SERVICES, AREAS } from '../../data/site';
+import { SERVICE_GALLERY } from '../../data/gallery';
 
 export function getStaticPaths() {
   return SERVICES.map((service) => ({
@@ -23,6 +24,10 @@ const cardMeta: Record<string, { badge: string; title: string }> = {
 const card = cardMeta[service.slug];
 const badge = card?.badge ?? 'Faber Concrete Spec';
 const pageTitle = card?.title ?? service.title;
+const pageGallery = [
+  ...service.gallery.map((img) => ({ ...img, headline: '', benefit: '' })),
+  ...(SERVICE_GALLERY[service.slug] ?? [])
+];
 ---
 
 <BaseLayout
@@ -129,15 +134,25 @@ const pageTitle = card?.title ?? service.title;
             </div>
           )}
 
-          {service.gallery.length > 0 && (
+          {pageGallery.length > 0 && (
             <div class="bg-white rounded-2xl p-6 border border-deep/10 shadow-sm">
-              <h2 class="font-display text-2xl font-bold uppercase text-deep mb-1">Reference Illustrations &amp; Patterns</h2>
-              <p class="text-xs text-muted mb-4">Reference illustrations showing crew workflow, edge finishing, and stamped color profiles.</p>
+              <h2 class="font-display text-2xl font-bold uppercase text-deep mb-1">What the Finish Looks Like</h2>
+              <p class="text-xs text-muted mb-4">Illustrations of the work and the finishes.</p>
               <div class="grid sm:grid-cols-2 gap-4">
-                {service.gallery.map((img) => (
+                {pageGallery.map((img) => (
                   <figure class="rounded-xl overflow-hidden border border-deep/10 bg-surface">
-                    <img src={img.url} alt={img.alt} loading="lazy" class="w-full h-48 object-cover" />
-                    <figcaption class="p-3 text-xs text-muted">{img.alt}</figcaption>
+                    <div class="relative">
+                      <img src={img.url} alt={img.alt} loading="lazy" class="w-full h-48 object-cover" />
+                      <span class="absolute bottom-2 right-2 text-[10px] tracking-wide text-white/50">Illustration</span>
+                    </div>
+                    {img.headline ? (
+                      <figcaption class="p-3">
+                        <div class="font-display text-base font-bold uppercase text-deep leading-tight">{img.headline}</div>
+                        <p class="text-xs text-muted mt-1 leading-relaxed">{img.benefit}</p>
+                      </figcaption>
+                    ) : (
+                      <figcaption class="p-3 text-xs text-muted">{img.alt}</figcaption>
+                    )}
                   </figure>
                 ))}
               </div>

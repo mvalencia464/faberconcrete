@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import EstimateForm from '../components/EstimateForm.astro';
 import { SITE, SERVICES, GUIDES, REVIEWS, HOMEPAGE_FAQS } from '../data/site';
+import { GALLERY } from '../data/gallery';
 
 const serviceCards: Record<string, { title: string; badge: string; cta: string }> = {
   driveways: { title: 'Concrete Driveways', badge: '5" Slab + 21AA', cta: 'Explore Driveway Spec' },
@@ -205,6 +206,103 @@ const countyCards = [
             </article>
           );
         })}
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="py-16 lg:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-accent">The Work · Driveways, Patios &amp; Finishes</span>
+        <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold uppercase text-deep mt-2">
+          A Driveway That Holds Up. A Backyard You Actually Use.
+        </h2>
+        <p class="text-base text-muted mt-4 leading-relaxed">
+          A thin slab cracks, heaves, and costs you twice — once to pour, once to redo. A backyard with nowhere to sit goes unused all summer. This is what the work looks like: five inches, six on the approach, compacted 21AA underneath.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {GALLERY.filter((g) => g.group === 'driveway' || g.group === 'patio').map((item, i) => (
+          <figure
+            class:list={[
+              'bg-surface rounded-2xl border border-deep/10 overflow-hidden shadow-sm',
+              i === 0 && 'lg:col-span-2'
+            ]}
+          >
+            <div class="relative aspect-[3/2] overflow-hidden">
+              <img
+                src={item.url}
+                alt={item.alt}
+                loading="lazy"
+                width="1600"
+                height="1067"
+                class="w-full h-full object-cover"
+              />
+              <span class="absolute bottom-2 right-2 text-[10px] tracking-wide text-white/50">Illustration</span>
+            </div>
+            <figcaption class="p-5">
+              <h3 class="font-display text-xl font-bold uppercase text-deep leading-tight">{item.headline}</h3>
+              <p class="text-sm text-muted mt-1.5 leading-relaxed">{item.benefit}</p>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+
+      <div class="mt-14">
+        <h3 class="font-display text-2xl sm:text-3xl font-bold uppercase text-deep">Up Close: The Finish</h3>
+        <p class="text-sm text-muted mt-2 max-w-2xl leading-relaxed">
+          The finish is the part you live with. A cheap finish flakes, puddles, and roughs up in the first year. Ours is put on by finishers with 25+ years on the tools.
+        </p>
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-5 mt-6">
+          {GALLERY.filter((g) => g.group === 'closeup').map((item) => (
+            <figure class="bg-surface rounded-2xl border border-deep/10 overflow-hidden shadow-sm">
+              <div class="relative aspect-[3/2] overflow-hidden">
+                <img
+                  src={item.url}
+                  alt={item.alt}
+                  loading="lazy"
+                  width="1200"
+                  height="800"
+                  class="w-full h-full object-cover"
+                />
+                <span class="absolute bottom-2 right-2 text-[10px] tracking-wide text-white/50">Illustration</span>
+              </div>
+              <figcaption class="p-4">
+                <h4 class="font-display text-base font-bold uppercase text-deep leading-tight">{item.headline}</h4>
+                <p class="text-xs text-muted mt-1 leading-relaxed">{item.benefit}</p>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      </div>
+
+      <div class="mt-14">
+        <h3 class="font-display text-2xl sm:text-3xl font-bold uppercase text-deep">Choose Your Finish</h3>
+        <p class="text-sm text-muted mt-2 max-w-2xl leading-relaxed">
+          A driveway, a patio, and a walkway do not all want the same surface. Pick the finish that fits where it goes.
+        </p>
+        <div class="grid md:grid-cols-2 gap-6 mt-6">
+          {GALLERY.filter((g) => g.group === 'finish').map((item) => (
+            <figure class="bg-surface rounded-2xl border border-deep/10 overflow-hidden shadow-sm">
+              <div class="relative aspect-[3/2] overflow-hidden">
+                <img
+                  src={item.url}
+                  alt={item.alt}
+                  loading="lazy"
+                  width="1200"
+                  height="800"
+                  class="w-full h-full object-cover"
+                />
+                <span class="absolute bottom-2 right-2 text-[10px] tracking-wide text-white/50">Illustration</span>
+              </div>
+              <figcaption class="p-5">
+                <h4 class="font-display text-xl font-bold uppercase text-deep leading-tight">{item.headline}</h4>
+                <p class="text-sm text-muted mt-1.5 leading-relaxed">{item.benefit}</p>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
       </div>
     </div>
   </section>
