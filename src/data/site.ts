@@ -78,6 +78,8 @@ export const SITE = {
     'Concrete flatwork',
     'Stamped concrete',
     'Concrete pavers',
+    'Heated driveways',
+    'Snow melt driveways',
     '5-inch concrete slabs',
     '6-inch driveway approaches',
     '21AA aggregate base'
@@ -170,6 +172,69 @@ export const SERVICES: ServiceItem[] = [
       {
         url: 'https://media.stokeleads.com/faberconcrete/media-generation-faber-concrete-video2-still-b-0-38739a68-2567-4789-b4c4-abcc5a78a39f.avif',
         alt: 'Illustration of a person standing on a new driveway, looking toward the street.'
+      }
+    ]
+  },
+  {
+    slug: 'heated-driveways',
+    title: 'Heated driveways',
+    seoTitle: 'Heated Driveways in Metro Detroit | Faber Concrete',
+    seoDescription:
+      'Heated concrete driveways in Metro Detroit, poured five inches thick on compacted 21AA. Snow melts as it lands — no shoveling, no salt. Call (810) 360-7385.',
+    shortDescription:
+      'Snow melts as it lands. A heated driveway poured on the same five-inch spec, so winter mornings start with a clear drive instead of a shovel.',
+    fullDescription:
+      'A heated driveway has its heating built into the slab before the pour, so snow and ice melt on the surface instead of building up for you to shovel, blow, and salt. Faber Concrete pours it on the same spec as every driveway we do: five inches thick, six on the approach, graded and compacted 21AA underneath. The heat handles the winter. The slab still has to handle Michigan.',
+    highlights: [
+      'Snow and ice melt on the surface',
+      'No shoveling or salting routine',
+      'Five inches, never four',
+      'Graded and compacted 21AA base'
+    ],
+    heroImage: {
+      url: 'https://media.stokeleads.com/faberconcrete/gallery/heated-driveway-winter.webp',
+      alt: 'Illustration of a heated concrete driveway staying clear while snow covers the lawn and roof.'
+    },
+    sections: [
+      {
+        heading: 'Winter mornings, handled',
+        body: 'Michigan snow does not wait for a convenient time. It lands overnight, packs down under tires, and turns to ice at the approach where the street plow leaves its ridge. A heated driveway is built to melt that snow and ice on the surface, so the drive is clear when you need to leave — no shovel before work, no salt tracked into the house, no ice patch waiting at the bottom of the slope.'
+      },
+      {
+        heading: 'Built in before the pour',
+        body: 'Heating is not something added on top of a finished driveway. It is built into the slab before concrete is placed, which means a heated driveway is planned at the site look, not decided after forming starts. If your current driveway is being replaced, that is the time to do it. Matt walks the site, specs the driveway and the heating together, and puts both in the written contract before anything is formed.'
+      },
+      {
+        heading: 'Same five-inch slab underneath',
+        body: 'Heat does not excuse a thin slab. A heated Faber driveway is still five inches on the drive and six on the approach, over graded, mechanically compacted 21AA — never poured over dirt or sand. Freeze-thaw and delivery trucks do not care whether the driveway is heated. The structure under the surface is the same one we pour everywhere.'
+      },
+      {
+        heading: 'Plan it with the spring schedule',
+        body: 'Heated driveways are scheduled like every other pour: site look first, written estimate, contract before forming. April and May fill first. If a clear driveway next winter is the goal, the conversation starts with the address — send the form and Matt will confirm coverage and look at the site.'
+      }
+    ],
+    faqs: [
+      {
+        q: 'Can you add heat to my existing driveway?',
+        a: 'The heating is built into the slab before the pour, so it goes in when a driveway is poured or replaced. Send your address and Matt will look at what you have and tell you plainly what makes sense.'
+      },
+      {
+        q: 'Is a heated driveway still five inches thick?',
+        a: 'Yes. Five inches on the driveway, six on the approach, compacted 21AA underneath — the same spec as every Faber driveway.'
+      },
+      {
+        q: 'Where do you work?',
+        a: 'Wayne, Oakland, Macomb, Washtenaw, and Livingston counties, homes and commercial properties. We work in select ZIP codes in each county — send your address and we will confirm coverage.'
+      }
+    ],
+    gallery: [
+      {
+        url: 'https://media.stokeleads.com/faberconcrete/gallery/heated-driveway-winter.webp',
+        alt: 'Illustration of a heated driveway staying clear in winter while snow covers the lawn.'
+      },
+      {
+        url: 'https://media.stokeleads.com/faberconcrete/faber-concrete-finished-driveway.avif',
+        alt: 'Illustration of a finished concrete driveway in Metro Detroit.'
       }
     ]
   },
@@ -851,7 +916,7 @@ export const REVIEWS = [
 export const HOMEPAGE_FAQS = [
   {
     q: 'What concrete work do you take on?',
-    a: 'Driveways, approaches, flatwork, stamped concrete, and pavers. Concrete is all we do — roofing is a separate company.'
+    a: 'Driveways, heated driveways, approaches, flatwork, stamped concrete, and pavers. Concrete is all we do — roofing is a separate company.'
   },
   {
     q: 'How thick is the slab?',
@@ -872,6 +937,10 @@ export const HOMEPAGE_FAQS = [
   {
     q: 'Do you do stamped concrete and pavers?',
     a: 'Yes. Stamped concrete and pavers are part of the work, for a driveway or patio that should look finished. A stamp still sits on five inches over compacted 21AA, six inches if it is an approach. The pattern photos are illustrations of the finish, so you can compare them before the pour.'
+  },
+  {
+    q: 'Do you do heated driveways?',
+    a: 'Yes. The heating is built into the slab before the pour, on the same five-inch spec over compacted 21AA, so snow and ice melt on the surface instead of waiting for a shovel. It is planned at the site look and written into the contract.'
   },
   {
     q: 'How do I get an estimate?',

@@ -17,6 +17,7 @@ const counties = AREAS.filter((a) => a.type === 'county');
 
 const cardMeta: Record<string, { badge: string; title: string }> = {
   driveways: { badge: '5" Slab + 21AA', title: 'Concrete Driveways' },
+  'heated-driveways': { badge: 'Snow Melt + 5" Slab', title: 'Heated Driveways' },
   approaches: { badge: '6" Street Apron', title: 'Driveway Approaches' },
   flatwork: { badge: '5" Full Depth', title: 'Concrete Flatwork' },
   patios: { badge: 'Decorative + Structural', title: 'Stamped Concrete & Pavers' }
@@ -63,7 +64,7 @@ const pageGallery = [
             <p class="text-base text-white/85 leading-relaxed">{service.shortDescription}</p>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
               {service.highlights.map((h) => (
-                <div class="bg-white/10 border border-white/15 rounded-xl px-3.5 py-2 text-xs font-bold text-gold">✓ {h}</div>
+                <div class="bg-white/10 border border-white/15 rounded-xl px-3.5 py-2 text-xs font-bold text-white">✓ {h}</div>
               ))}
             </div>
             <div class="pt-3 flex flex-wrap gap-3">
