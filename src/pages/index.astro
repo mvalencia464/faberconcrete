@@ -27,95 +27,33 @@ const countyCards = [
   howTo={true}
 >
   <section class="relative bg-deep text-white overflow-hidden">
-    <div
-      class="absolute inset-0 opacity-25 pointer-events-none"
-      style="background-image: linear-gradient(to right, rgba(216, 223, 218, 0.22) 1px, transparent 1px), linear-gradient(to bottom, rgba(216, 223, 218, 0.22) 1px, transparent 1px), linear-gradient(to right, rgba(216, 223, 218, 0.08) 1px, transparent 1px), linear-gradient(to bottom, rgba(216, 223, 218, 0.08) 1px, transparent 1px), repeating-linear-gradient(45deg, rgba(212, 162, 76, 0.04) 0px, rgba(212, 162, 76, 0.04) 2px, transparent 2px, transparent 12px); background-size: 96px 96px, 96px 96px, 24px 24px, 24px 24px, 100% 100%;"
-    >
-    </div>
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-20 relative z-10">
+    <img
+      src={SITE.heroImage.url}
+      alt={SITE.heroImage.alt}
+      class="absolute inset-0 w-full h-full object-cover"
+      width="1600"
+      height="710"
+      fetchpriority="high"
+    />
+    <div class="absolute inset-0 bg-gradient-to-r from-deep via-deep/90 to-deep/40"></div>
+    <span class="absolute bottom-3 left-4 z-10 text-[10px] tracking-wide text-white/50">Illustration</span>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-24 relative z-10">
       <div class="grid lg:grid-cols-12 gap-10 items-center">
         <div class="lg:col-span-7 space-y-6">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent text-white text-xs font-bold uppercase tracking-wide">
-            Metro Detroit • Wayne, Oakland, Macomb, Washtenaw &amp; Livingston Counties
-          </div>
+          <p class="text-xs font-bold uppercase tracking-widest text-white/70">
+            Metro Detroit · Wayne, Oakland, Macomb, Washtenaw &amp; Livingston Counties
+          </p>
           <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold uppercase tracking-tight leading-[1.05]">
             Metro Detroit Concrete Driveways: Built <span class="text-accent">Five Inches Thick.</span>
           </h1>
           <p class="text-base sm:text-lg text-white/85 leading-relaxed max-w-2xl">
             Premium, long-lasting driveways, approaches, and flatwork with six inches at the street. Compacted 21AA crushed aggregate under every slab—because five inches is our standard.
           </p>
-          {/* HERO STATS — stubbed Nov 20, 2026. Restore by removing this comment wrapper.
-          <div class="grid grid-cols-3 gap-3 sm:gap-4 pt-1 max-w-xl">
-            <div class="bg-white/5 border border-white/15 rounded-xl p-3.5">
-              <div class="font-display text-2xl sm:text-3xl font-bold text-gold">5 INCH</div>
-              <div class="text-xs sm:text-sm font-semibold text-white/90 mt-0.5">Never four</div>
-            </div>
-            <div class="bg-white/5 border border-white/15 rounded-xl p-3.5">
-              <div class="font-display text-2xl sm:text-3xl font-bold text-gold">6 INCH</div>
-              <div class="text-xs sm:text-sm font-semibold text-white/90 mt-0.5">On the approach</div>
-            </div>
-            <div class="bg-white/5 border border-white/15 rounded-xl p-3.5">
-              <div class="font-display text-2xl sm:text-3xl font-bold text-gold">21AA</div>
-              <div class="text-xs sm:text-sm font-semibold text-white/90 mt-0.5">Compacted base</div>
-            </div>
-          </div>
-          */}
-          <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-[13px] leading-snug max-w-2xl">
-            <a href="/reviews" class="flex items-center gap-2 hover:text-gold">
-              <span class="text-gold text-sm leading-none shrink-0">★★★★★</span>
-              <span class="text-white/85"><strong class="text-white">5.0</strong> Rating<br />(5 Reviews)</span>
-            </a>
-            <div class="flex items-center gap-2">
-              <svg class="w-5 h-5 text-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2" /><line x1="16" y1="2" x2="16" y2="6" /><line x1="8" y1="2" x2="8" y2="6" /><line x1="3" y1="10" x2="21" y2="10" /></svg>
-              <span class="text-white/85">April &amp; May<br />booking up fast!</span>
-            </div>
-            <div class="flex items-center gap-2">
-              <svg class="w-5 h-5 text-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M8 12.5l2.5 2.5L16 9.5" /></svg>
-              <span class="text-white/85">Written contract<br />before forming</span>
-            </div>
-            <div class="flex items-center gap-2">
-              <svg class="h-7 w-auto text-gold shrink-0" viewBox="0 0 600 220" fill="none" aria-label="Matt Faber signature" role="img">
-                <defs>
-                  <filter id="ink-bleed" x="-5%" y="-5%" width="110%" height="110%">
-                    <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" result="noise" />
-                    <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.2" xChannelSelector="R" yChannelSelector="G" />
-                  </filter>
-                </defs>
-                <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" filter="url(#ink-bleed)">
-                  <path stroke-width="7" d="M 42,135 C 48,125 65,65 78,42 C 81,37 83,45 81,58 C 78,78 73,102 74,108 C 75,112 95,62 112,46 C 116,42 118,48 115,62 C 109,88 102,115 104,124" />
-                  <path stroke-width="5.6" d="M 104,124 C 112,112 126,102 134,104 C 138,105 136,116 128,122 C 121,127 115,123 118,115 C 122,107 132,104 136,108 C 139,112 136,121 141,122 C 148,123 162,92 174,62 C 176,57 173,68 167,92 C 162,110 161,121 167,122 C 175,123 190,90 202,60 C 204,55 201,67 195,92 C 190,111 190,122 198,121 C 208,120 222,111 232,105" />
-                  <path stroke-width="5" d="M 152,85 C 178,81 206,77 228,76" />
-                  <path stroke-width="7" d="M 278,45 C 272,72 262,118 253,146 C 249,158 242,162 238,156" />
-                  <path stroke-width="6.4" d="M 256,52 C 276,44 308,38 334,39 C 340,39 336,44 328,47" />
-                  <path stroke-width="5.4" d="M 254,94 C 272,91 294,88 308,88" />
-                  <path stroke-width="5.6" d="M 284,114 C 292,104 304,99 310,102 C 314,104 310,115 301,120 C 294,124 289,119 293,111 C 297,104 306,102 310,106 C 312,110 310,119 315,120 C 323,121 342,84 352,54 C 355,46 350,48 345,62 C 338,84 333,109 336,118 C 339,125 352,120 356,110 C 359,103 353,99 348,103 C 344,107 347,114 356,114 C 366,114 378,107 382,101 C 385,96 379,94 374,99 C 369,105 370,117 379,118 C 388,119 398,109 405,101 C 408,98 411,100 410,105 C 408,112 409,117 416,117 C 428,117 458,108 492,102" />
-                  <path stroke-width="4.8" d="M 115,154 C 205,142 335,132 468,131 C 478,131 472,135 452,138 C 385,146 310,154 265,160" />
-                </g>
-              </svg>
-              <span class="text-white/90 italic">“Five inches.<br />Every time.”</span>
-            </div>
-          </div>
-          <div class="rounded-2xl overflow-hidden border border-white/15 bg-black/40 shadow-2xl">
-            <div class="relative aspect-[16/9] w-full overflow-hidden">
-              <img
-                src={SITE.heroImage.url}
-                alt={SITE.heroImage.alt}
-                class="w-full h-full object-cover"
-                width="1600"
-                height="710"
-                fetchpriority="high"
-              />
-              <span class="absolute bottom-3 right-3 bg-white/95 rounded-lg px-2 py-1.5 shadow-lg">
-                <img
-                  src={SITE.logos.wordmark}
-                  alt="Faber Concrete"
-                  class="h-8 w-auto"
-                  width="1896"
-                  height="709"
-                />
-              </span>
-            </div>
-          </div>
+          <p class="text-sm text-white/85">
+            <a href="/reviews" class="hover:underline"><span class="text-gold">★★★★★</span> <strong class="text-white">5.0</strong> rating</a>
+            <span class="text-white/40 mx-2">·</span> Written contract before forming
+            <span class="text-white/40 mx-2">·</span> April &amp; May booking now
+          </p>
         </div>
         <div class="lg:col-span-5">
           <EstimateForm compact={true} />
@@ -124,38 +62,14 @@ const countyCards = [
     </div>
   </section>
 
-  <section class="bg-panel border-b border-deep/10 py-6">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
-        <div class="bg-white rounded-xl p-4 border border-deep/10 flex items-center gap-3.5 shadow-sm">
-          <div class="w-11 h-11 rounded-lg bg-deep text-gold font-display font-bold text-xl flex items-center justify-center shrink-0">5"</div>
-          <div>
-            <div class="text-[11px] font-bold uppercase tracking-wider text-accent">Driveway Slab</div>
-            <div class="font-display text-lg font-bold text-deep leading-tight">Five Inches, Never Four</div>
-          </div>
-        </div>
-        <div class="bg-white rounded-xl p-4 border border-deep/10 flex items-center gap-3.5 shadow-sm">
-          <div class="w-11 h-11 rounded-lg bg-deep text-gold font-display font-bold text-xl flex items-center justify-center shrink-0">6"</div>
-          <div>
-            <div class="text-[11px] font-bold uppercase tracking-wider text-accent">Street Apron</div>
-            <div class="font-display text-lg font-bold text-deep leading-tight">Six Inches on Approach</div>
-          </div>
-        </div>
-        <div class="bg-white rounded-xl p-4 border border-deep/10 flex items-center gap-3.5 shadow-sm">
-          <div class="w-11 h-11 rounded-lg bg-deep text-gold font-display font-bold text-sm flex items-center justify-center shrink-0">21AA</div>
-          <div>
-            <div class="text-[11px] font-bold uppercase tracking-wider text-accent">Under the Slab</div>
-            <div class="font-display text-lg font-bold text-deep leading-tight">Graded &amp; Compacted</div>
-          </div>
-        </div>
-        <div class="bg-white rounded-xl p-4 border border-deep/10 flex items-center gap-3.5 shadow-sm">
-          <div class="w-11 h-11 rounded-lg bg-deep text-gold font-display font-bold text-[10px] leading-none tracking-tight text-center flex items-center justify-center shrink-0 px-1">25+ YRS</div>
-          <div>
-            <div class="text-[11px] font-bold uppercase tracking-wider text-accent">The Bid &amp; Crew</div>
-            <div class="font-display text-lg font-bold text-deep leading-tight">Priced Down the Middle</div>
-          </div>
-        </div>
-      </div>
+  <section class="border-b border-deep/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5">
+      <ul class="flex flex-wrap gap-x-10 gap-y-3 text-sm text-deep">
+        <li><strong class="font-display text-lg">5"</strong> <span class="text-muted">driveway slab, never four</span></li>
+        <li><strong class="font-display text-lg">6"</strong> <span class="text-muted">on the approach</span></li>
+        <li><strong class="font-display text-lg">21AA</strong> <span class="text-muted">graded &amp; compacted base</span></li>
+        <li><strong class="font-display text-lg">25+ yrs</strong> <span class="text-muted">finishers, priced down the middle</span></li>
+      </ul>
     </div>
   </section>
 
@@ -185,9 +99,6 @@ const countyCards = [
                   height="420"
                   class="w-full h-full object-cover"
                 />
-                <span class="absolute top-3 left-3 bg-deep/90 text-gold text-xs font-display font-bold uppercase px-2.5 py-1 rounded">
-                  {card?.badge}
-                </span>
               </a>
               <div class="p-6 flex-1 flex flex-col">
                 <h3 class="font-display text-2xl font-bold uppercase text-deep">
@@ -309,11 +220,11 @@ const countyCards = [
 
   <section class="py-16 lg:py-20 bg-deep text-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid lg:grid-cols-12 gap-10 items-center">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
         <div class="lg:col-span-5 space-y-5">
-          <span class="text-xs font-bold uppercase tracking-widest text-gold">Homeowner Engineering Comparison</span>
+          <span class="text-xs font-bold uppercase tracking-widest text-white/60">Why the slab is thicker</span>
           <h2 class="font-display text-3xl sm:text-4xl font-bold uppercase leading-tight">
-            Why the Slab is Thicker: Michigan Cold &amp; 20-Ton Trucks
+            Michigan Cold &amp; 20-Ton Trucks
           </h2>
           <p class="text-sm sm:text-base text-white/80 leading-relaxed">
             Most contractors pour four inches over dirt or a thin layer of sand. Skipping that extra inch saves them <strong>$600 to $700</strong> on an average driveway—what Matt calls <em>“tripping over dollars to pick up pennies.”</em>
@@ -321,121 +232,69 @@ const countyCards = [
           <p class="text-sm sm:text-base text-white/80 leading-relaxed">
             A thin slab rarely fails in year one. Instead, Michigan freeze-thaw cycles and heavy delivery trucks crack it early so you live with a driveway you hate long before you are ready to tear it out.
           </p>
-          <div class="pt-2 flex flex-wrap gap-3">
-            <button id="btn-spec-faber" type="button" class="px-4 py-2.5 rounded-xl bg-accent text-white font-display font-bold uppercase text-sm tracking-wider shadow-lg transition cursor-pointer">
-              Faber Concrete Spec (5" / 6" + 21AA)
-            </button>
-            <button id="btn-spec-cheap" type="button" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-display font-bold uppercase text-sm tracking-wider border border-white/15 transition cursor-pointer">
-              Typical Low Bid (4" on Sand/Dirt)
-            </button>
-          </div>
-          <a href="/calculator" class="inline-flex items-center gap-2 text-sm font-bold text-gold hover:underline">
-            Open Full Driveway &amp; Approach Cost Calculator →
+          <a href="/calculator" class="inline-flex items-center gap-2 text-sm font-bold text-white hover:underline">
+            Open the driveway &amp; approach cost calculator →
           </a>
         </div>
         <div class="lg:col-span-7">
-          <div id="slab-visualizer-card" class="bg-white/5 border border-white/15 rounded-2xl p-6 sm:p-8 shadow-2xl">
-            <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-6 border-b border-white/10">
+          <div class="inline-flex bg-white/10 rounded-full p-1 mb-5" role="group" aria-label="Compare slab specs">
+            <button id="btn-spec-faber" type="button" class="px-4 py-2 rounded-full bg-white text-deep text-sm font-bold cursor-pointer">Faber: 5" / 6" + 21AA</button>
+            <button id="btn-spec-cheap" type="button" class="px-4 py-2 rounded-full text-white/70 text-sm font-bold cursor-pointer">Low bid: 4" on sand</button>
+          </div>
+          <div id="viz-concrete-layer" class="rounded-xl bg-stone-100 text-deep px-5 py-5 transition-all duration-300">
+            <div class="flex items-center justify-between gap-4">
               <div>
-                <span id="viz-badge" class="inline-block px-2.5 py-0.5 rounded bg-accent text-white text-xs font-bold uppercase tracking-wider">Faber Standard</span>
-                <h3 id="viz-title" class="font-display text-2xl font-bold uppercase mt-1">5" Driveway / 6" Approach on Compacted 21AA</h3>
+                <div class="font-bold">Concrete slab</div>
+                <p id="viz-concrete-desc" class="text-sm text-deep/70 mt-1">Hand-troweled and broom-finished by 25+ year finishers. Built for freeze-thaw and delivery trucks.</p>
               </div>
-              <div class="text-right">
-                <div class="text-xs text-white/60 uppercase font-semibold">Freeze-Thaw &amp; Load Rating</div>
-                <div id="viz-rating" class="font-display text-xl font-bold text-gold">20-Ton Truck Ready</div>
-              </div>
-            </div>
-            <div class="space-y-3">
-              <div class="flex items-center justify-between text-xs font-semibold text-white/70 px-2">
-                <span>↑ Surface: Hand-troweled &amp; broom-finished by 25+ yr finishers</span>
-                <span id="viz-load-note" class="text-gold">Heavy Load Distributed</span>
-              </div>
-              <div id="viz-concrete-layer" class="rounded-xl bg-gradient-to-r from-stone-300 via-stone-200 to-stone-300 text-deep p-5 border-2 border-white shadow-inner transition-all duration-300">
-                <div class="flex flex-wrap items-center justify-between gap-2">
-                  <div>
-                    <span class="text-xs font-bold uppercase tracking-wider text-accent">Layer 1 · Structural Concrete Slab</span>
-                    <div id="viz-concrete-thickness" class="font-display text-2xl font-bold uppercase">5.0 Inches (Driveway) / 6.0 Inches (Approach)</div>
-                  </div>
-                  <span id="viz-concrete-tag" class="px-3 py-1 rounded-lg bg-deep text-white text-xs font-bold">+25% to +50% More Concrete Depth</span>
-                </div>
-                <p id="viz-concrete-desc" class="text-xs text-deep/80 mt-2 font-medium">
-                  Full five-inch slab across the entire driveway and six inches at the street apron prevents flexural cracking under delivery trucks and winter heave.
-                </p>
-              </div>
-              <div id="viz-base-layer" class="rounded-xl bg-amber-900/40 border-2 border-gold/50 p-4 transition-all duration-300">
-                <div class="flex flex-wrap items-center justify-between gap-2">
-                  <div>
-                    <span class="text-xs font-bold uppercase tracking-wider text-gold">Layer 2 · Sub-Base Preparation</span>
-                    <div id="viz-base-title" class="font-display text-xl font-bold uppercase text-white">Graded &amp; Mechanically Compacted 21AA Crushed Aggregate</div>
-                  </div>
-                  <span id="viz-base-tag" class="px-2.5 py-1 rounded bg-gold/20 text-gold text-xs font-bold">Zero Washout Risk</span>
-                </div>
-                <p id="viz-base-desc" class="text-xs text-white/80 mt-1.5">
-                  Angular 21AA stone locks together under compaction and drains properly through Michigan freeze-thaw cycles without eroding out from under the slab.
-                </p>
-              </div>
-              <div class="rounded-xl bg-stone-900/80 border border-white/10 p-3.5 text-xs text-white/70">
-                <strong>Layer 3 · Native Michigan Subgrade:</strong> Excavated &amp; graded to proper pitch before 21AA placement (Never poured directly on dirt).
-              </div>
-            </div>
-            <div class="mt-6 pt-5 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
-              <div class="flex items-center gap-3">
-                <img src={SITE.methodInfographic.url} alt={SITE.methodInfographic.alt} class="w-24 h-16 object-contain bg-white rounded-lg border border-white/20" />
-                <p class="text-xs text-white/75">
-                  <strong>Every Estimate In Writing:</strong> Slab thickness (5" &amp; 6") and compacted 21AA base are written directly into your contract.
-                </p>
-              </div>
-              <a href="/contact" class="shrink-0 px-4 py-2 rounded-lg bg-white text-deep font-display font-bold text-xs uppercase tracking-wider hover:bg-gold transition">
-                Book Site Look
-              </a>
+              <div id="viz-concrete-dim" class="font-display text-3xl font-bold whitespace-nowrap">5" / 6"</div>
             </div>
           </div>
+          <div id="viz-base-layer" class="rounded-xl bg-white/10 px-5 py-5 mt-3 transition-all duration-300">
+            <div class="flex items-center justify-between gap-4">
+              <div>
+                <div id="viz-base-title" class="font-bold">Compacted 21AA base</div>
+                <p id="viz-base-desc" class="text-sm text-white/70 mt-1">Graded and mechanically compacted before forming. Never poured over dirt.</p>
+              </div>
+              <div id="viz-base-dim" class="font-display text-3xl font-bold whitespace-nowrap">21AA</div>
+            </div>
+          </div>
+          <div class="px-5 py-3 mt-1 text-sm text-white/60">
+            <strong class="text-white/80">Native subgrade</strong> — excavated and pitched so water runs off, not under.
+          </div>
+          <p class="mt-5 text-sm text-white/85">
+            Spec written into your contract before we form.
+            <a href="/contact" class="font-bold text-white hover:underline ml-2">Book a site look →</a>
+          </p>
         </div>
       </div>
     </div>
   </section>
   <script is:inline>
     function setSlabMode(mode) {
-      const btnFaber = document.getElementById('btn-spec-faber');
-      const btnCheap = document.getElementById('btn-spec-cheap');
-      const on = 'px-4 py-2.5 rounded-xl bg-accent text-white font-display font-bold uppercase text-sm tracking-wider shadow-lg transition cursor-pointer';
-      const off = 'px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-display font-bold uppercase text-sm tracking-wider border border-white/15 transition cursor-pointer';
-      if (mode === 'faber') {
-        btnFaber.className = on;
-        btnCheap.className = off;
-        document.getElementById('viz-badge').textContent = 'Faber Standard';
-        document.getElementById('viz-badge').className = 'inline-block px-2.5 py-0.5 rounded bg-accent text-white text-xs font-bold uppercase tracking-wider';
-        document.getElementById('viz-title').textContent = '5" Driveway / 6" Approach on Compacted 21AA';
-        document.getElementById('viz-rating').textContent = '20-Ton Truck Ready';
-        document.getElementById('viz-rating').className = 'font-display text-xl font-bold text-gold';
-        document.getElementById('viz-concrete-layer').className = 'rounded-xl bg-gradient-to-r from-stone-300 via-stone-200 to-stone-300 text-deep p-5 border-2 border-white shadow-inner transition-all duration-300';
-        document.getElementById('viz-concrete-thickness').textContent = '5.0 Inches (Driveway) / 6.0 Inches (Approach)';
-        document.getElementById('viz-concrete-tag').textContent = '+25% to +50% More Concrete Depth';
-        document.getElementById('viz-concrete-desc').textContent = 'Full five-inch slab across the entire driveway and six inches at the street apron prevents flexural cracking under delivery trucks and winter heave.';
-        document.getElementById('viz-base-layer').className = 'rounded-xl bg-amber-900/40 border-2 border-gold/50 p-4 transition-all duration-300';
-        document.getElementById('viz-base-title').textContent = 'Graded & Mechanically Compacted 21AA Crushed Aggregate';
-        document.getElementById('viz-base-tag').textContent = 'Zero Washout Risk';
-        document.getElementById('viz-base-desc').textContent = 'Angular 21AA stone locks together under compaction and drains properly through Michigan freeze-thaw cycles without eroding out from under the slab.';
-      } else {
-        btnCheap.className = on;
-        btnFaber.className = off;
-        document.getElementById('viz-badge').textContent = 'Typical Low-Ball Shortcut';
-        document.getElementById('viz-badge').className = 'inline-block px-2.5 py-0.5 rounded bg-red-600 text-white text-xs font-bold uppercase tracking-wider';
-        document.getElementById('viz-title').textContent = '4" Thin Slab Poured Over Sand or Bare Dirt';
-        document.getElementById('viz-rating').textContent = 'High Early Crack Risk';
-        document.getElementById('viz-rating').className = 'font-display text-xl font-bold text-red-400';
-        document.getElementById('viz-concrete-layer').className = 'rounded-xl bg-stone-400/80 text-deep p-3.5 border-2 border-red-400 transition-all duration-300';
-        document.getElementById('viz-concrete-thickness').textContent = '4.0 Inches (Sometimes 3.5" in High Spots)';
-        document.getElementById('viz-concrete-tag').textContent = 'Saves ~$600–$700 Upfront';
-        document.getElementById('viz-concrete-desc').textContent = 'Skipping 1 inch on the drive and 2 inches on the apron leaves the slab vulnerable to delivery trucks and Michigan frost heave.';
-        document.getElementById('viz-base-layer').className = 'rounded-xl bg-red-950/50 border border-red-400/50 p-3.5 transition-all duration-300';
-        document.getElementById('viz-base-title').textContent = 'Loose Sand or Uncompacted Subgrade Dirt';
-        document.getElementById('viz-base-tag').textContent = 'Erosion & Void Risk';
-        document.getElementById('viz-base-desc').textContent = 'Sand and topsoil wash out under freeze-thaw water flow, leaving hollow voids where the 4-inch slab snaps.';
-      }
+      var on = 'px-4 py-2 rounded-full bg-white text-deep text-sm font-bold cursor-pointer';
+      var off = 'px-4 py-2 rounded-full text-white/70 text-sm font-bold cursor-pointer';
+      var faber = mode === 'faber';
+      document.getElementById('btn-spec-faber').className = faber ? on : off;
+      document.getElementById('btn-spec-cheap').className = faber ? off : on;
+      document.getElementById('viz-concrete-layer').className = faber
+        ? 'rounded-xl bg-stone-100 text-deep px-5 py-5 transition-all duration-300'
+        : 'rounded-xl bg-stone-300 text-deep px-5 py-3 transition-all duration-300';
+      document.getElementById('viz-concrete-dim').textContent = faber ? '5" / 6"' : '4"';
+      document.getElementById('viz-concrete-desc').textContent = faber
+        ? 'Hand-troweled and broom-finished by 25+ year finishers. Built for freeze-thaw and delivery trucks.'
+        : 'Skipping an inch on the drive and two on the apron saves about $600-$700 upfront, and leaves the slab to crack early.';
+      document.getElementById('viz-base-layer').className = faber
+        ? 'rounded-xl bg-white/10 px-5 py-5 mt-3 transition-all duration-300'
+        : 'rounded-xl bg-white/5 px-5 py-3 mt-3 transition-all duration-300';
+      document.getElementById('viz-base-title').textContent = faber ? 'Compacted 21AA base' : 'Sand or bare dirt';
+      document.getElementById('viz-base-dim').textContent = faber ? '21AA' : '—';
+      document.getElementById('viz-base-desc').textContent = faber
+        ? 'Graded and mechanically compacted before forming. Never poured over dirt.'
+        : 'Loose sand and topsoil wash out in freeze-thaw, leaving voids where a thin slab snaps.';
     }
-    document.getElementById('btn-spec-faber').addEventListener('click', () => setSlabMode('faber'));
-    document.getElementById('btn-spec-cheap').addEventListener('click', () => setSlabMode('cheap'));
+    document.getElementById('btn-spec-faber').addEventListener('click', function () { setSlabMode('faber'); });
+    document.getElementById('btn-spec-cheap').addEventListener('click', function () { setSlabMode('cheap'); });
   </script>
 
   <section class="py-16 lg:py-20 bg-surface">
@@ -475,7 +334,7 @@ const countyCards = [
           <p class="text-xs text-muted mt-2 leading-relaxed">Matt writes a formal contract, not just a loose estimate. Nothing is formed or poured until you review and approve every detail.</p>
         </div>
         <div class="bg-white rounded-2xl p-5 border border-deep/10 shadow-sm">
-          <div class="w-8 h-8 rounded-lg bg-deep text-gold font-display font-bold flex items-center justify-center text-sm mb-3">05</div>
+          <div class="w-8 h-8 rounded-lg bg-accent text-white font-display font-bold flex items-center justify-center text-sm mb-3">05</div>
           <div class="text-[11px] font-bold uppercase tracking-wider text-muted">The Job</div>
           <h3 class="font-display text-xl font-bold uppercase text-deep mt-0.5">Grade, Compact, Pour</h3>
           <p class="text-xs text-muted mt-2 leading-relaxed">Grade the whole area, compact 21AA, form, and pour. Finishers with 25+ years put a clean, durable finish on the slab.</p>
@@ -589,7 +448,7 @@ const countyCards = [
 
   <section class="py-16 lg:py-20 bg-deep text-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-xs font-bold uppercase tracking-wider text-gold">Homeowner Engineering Library</div>
+      <div class="text-xs font-bold uppercase tracking-wider text-white/60">Homeowner Engineering Library</div>
       <h2 class="font-display font-bold text-2xl sm:text-3xl uppercase mt-1">
         Technical Concrete Guides for Metro Detroit Homeowners
       </h2>
@@ -599,7 +458,7 @@ const countyCards = [
             href={`/guides/${g.slug}`}
             class="bg-white/5 hover:bg-white/10 border border-white/10 rounded-xl p-6 transition block"
           >
-            <div class="text-xs font-bold uppercase text-gold">{g.category} · {g.readTime}</div>
+            <div class="text-xs font-bold uppercase text-white/60">{g.category} · {g.readTime}</div>
             <h3 class="font-display font-bold text-xl uppercase mt-2">{g.title}</h3>
             <p class="text-sm text-white/75 mt-2 leading-relaxed">{g.summary}</p>
             <div class="mt-4 text-xs font-bold text-accent">Read Guide →</div>
