@@ -8,7 +8,7 @@ export interface GalleryItem {
   alt: string;
   headline: string;
   benefit: string;
-  group: 'driveway' | 'patio' | 'closeup' | 'finish';
+  group: 'driveway' | 'patio' | 'walkway' | 'closeup' | 'finish';
 }
 
 const R2 = 'https://media.stokeleads.com/faberconcrete/gallery';
@@ -22,10 +22,10 @@ export const GALLERY: GalleryItem[] = [
     group: 'driveway'
   },
   {
-    url: `${R2}/driveway-wide-brick-home.webp`,
-    alt: 'Illustration of a wide stamped concrete driveway in front of a brick home.',
-    headline: 'A cracked driveway drags the whole house down.',
-    benefit: 'A clean stamped finish on a full 5-inch slab. Curb appeal that holds up.',
+    url: `${R2}/driveway-stamped-border-street.webp`,
+    alt: 'Illustration of a stamped concrete driveway with a dark border seen from the street.',
+    headline: 'The approach is the first thing they see.',
+    benefit: 'Six inches at the street, five up the drive, on compacted 21AA.',
     group: 'driveway'
   },
   {
@@ -43,11 +43,18 @@ export const GALLERY: GalleryItem[] = [
     group: 'patio'
   },
   {
-    url: `${R2}/patio-pergola-round-fire-pit.webp`,
-    alt: 'Illustration of a stamped concrete patio with a pergola, outdoor kitchen, and round stone fire pit.',
-    headline: 'Summer wasted on a muddy yard.',
-    benefit: 'A patio on the same 5-inch slab and 21AA base as our driveways.',
-    group: 'patio'
+    url: `${R2}/driveway-aerial-broom-finish.webp`,
+    alt: 'Illustration of a broom-finished concrete driveway and approach seen from above.',
+    headline: 'Plain concrete, done right, still turns heads.',
+    benefit: 'Clean joints, proper pitch, five inches thick. No stamp needed to look sharp.',
+    group: 'driveway'
+  },
+  {
+    url: `${R2}/walkway-exposed-aggregate-steps.webp`,
+    alt: 'Illustration of an exposed aggregate concrete walkway leading to front steps.',
+    headline: 'A front walk that trips guests.',
+    benefit: 'Exposed aggregate for grip and looks, poured on the same compacted base.',
+    group: 'walkway'
   },
   {
     url: `${R2}/closeup-hand-stamping-wet-concrete.webp`,
@@ -57,17 +64,17 @@ export const GALLERY: GalleryItem[] = [
     group: 'closeup'
   },
   {
-    url: `${R2}/closeup-wet-patio-low-chairs.webp`,
-    alt: 'Illustration of a wet stamped concrete patio seen low to the ground with patio chairs behind.',
-    headline: 'Puddles, rough edges, bad joints.',
-    benefit: 'Clean joints and proper pitch — water runs off, not in.',
+    url: `${R2}/crew-pouring-driveway.webp`,
+    alt: 'Illustration of finishers screeding a freshly poured concrete driveway over a gravel base.',
+    headline: 'Poured over dirt, cracked by spring.',
+    benefit: 'We grade and compact 21AA first. Never dirt, never sand.',
     group: 'closeup'
   },
   {
-    url: `${R2}/closeup-wet-patio-string-lights.webp`,
-    alt: 'Illustration of a wet stamped concrete patio with string lights glowing behind.',
-    headline: 'No place to gather after dark.',
-    benefit: 'A patio made for evenings, not just for looking at.',
+    url: `${R2}/flatwork-commercial-joints.webp`,
+    alt: 'Illustration of commercial concrete flatwork with clean control joints.',
+    headline: 'Flatwork that puddles and heaves.',
+    benefit: 'Clean joints and proper pitch — water runs off, not in.',
     group: 'closeup'
   },
   {
@@ -102,8 +109,8 @@ const finishes = byGroup('finish');
 // Extra gallery images per service page, shown after that service's
 // existing gallery items in src/data/site.ts.
 export const SERVICE_GALLERY: Record<string, GalleryItem[]> = {
-  driveways: [driveways[0], driveways[1], driveways[2], closeups[0], closeups[3]],
+  driveways: [driveways[0], driveways[1], driveways[2], driveways[3], closeups[0], closeups[3]],
   approaches: [driveways[1]],
   flatwork: [closeups[3], finishes[0]],
-  patios: [patios[0], patios[1], closeups[2]]
+  patios: [patios[0], finishes[1]]
 };
