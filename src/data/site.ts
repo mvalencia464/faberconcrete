@@ -9,7 +9,7 @@ export interface ServiceItem {
   heroImage: { url: string; alt: string };
   sections: { heading: string; body: string }[];
   faqs: { q: string; a: string }[];
-  gallery: { url: string; alt: string }[];
+  gallery: { url: string; alt: string; photo?: boolean }[];
 }
 
 export interface AreaItem {
@@ -228,6 +228,11 @@ export const SERVICES: ServiceItem[] = [
       }
     ],
     gallery: [
+      {
+        url: 'https://media.stokeleads.com/faberconcrete/gallery/heated-driveway-tubing.webp',
+        alt: 'Hydronic tubing loops laid over insulation before the pour on a Faber heated driveway.',
+        photo: true
+      },
       {
         url: 'https://media.stokeleads.com/faberconcrete/gallery/heated-driveway-winter.webp',
         alt: 'Illustration of a heated driveway staying clear in winter while snow covers the lawn.'

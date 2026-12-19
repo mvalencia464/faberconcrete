@@ -138,13 +138,13 @@ const pageGallery = [
           {pageGallery.length > 0 && (
             <div class="bg-white rounded-2xl p-6 border border-deep/10 shadow-sm">
               <h2 class="font-display text-2xl font-bold uppercase text-deep mb-1">What the Finish Looks Like</h2>
-              <p class="text-xs text-muted mb-4">Illustrations of the work and the finishes.</p>
+              <p class="text-xs text-muted mb-4">The work and the finishes.</p>
               <div class="grid sm:grid-cols-2 gap-4">
                 {pageGallery.map((img) => (
                   <figure class="rounded-xl overflow-hidden border border-deep/10 bg-surface">
                     <div class="relative">
                       <img src={img.url} alt={img.alt} loading="lazy" class="w-full h-48 object-cover" />
-                      <span class="absolute bottom-2 right-2 text-[10px] tracking-wide text-white/50">Illustration</span>
+                      {!('photo' in img && img.photo) && <span class="absolute bottom-2 right-2 text-[10px] tracking-wide text-white/50">Illustration</span>}
                     </div>
                     {img.headline ? (
                       <figcaption class="p-3">
