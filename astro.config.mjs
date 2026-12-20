@@ -19,7 +19,7 @@ export default defineConfig({
   site: process.env.SITE_URL || 'https://faberconcrete.com',
   integrations: [
     sitemap({
-      filter: (page) => !page.includes('/admin') && !page.includes('/thanks'),
+      filter: (page) => !page.includes('/admin') && !page.includes('/thanks') && !page.includes('/alt'),
     }),
     cloudflareRedirectsFile(),
   ],
