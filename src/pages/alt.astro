@@ -1,0 +1,298 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import EstimateForm from '../components/EstimateForm.astro';
+import { HOMEPAGE_FAQS } from '../data/site';
+
+const C = 'https://media.stokeleads.com/faberconcrete/alt/';
+const F = 'https://media.stokeleads.com/faberconcrete/gallery/';
+const sliders = [
+  { title:'Driveway replacement', sub:'Cracked asphalt out, stamped concrete with a dark border in.', after:C+'38fc34fa7c7042eb.webp', before:C+'9cee34b367bd3b2a.webp', btag:'Cracked asphalt & patches', atag:'Stamped concrete, dark border' },
+  { title:'Three-car driveway', sub:'Heaved slabs and weeds in every joint, replaced with one seamless slab.', after:C+'a8b77cad3b6501df.webp', before:C+'before-three-car-driveway-v2.webp', btag:'Cracked, heaved & weed-filled', atag:'Seamless architectural concrete' },
+  { title:'Patio rebuild', sub:'A stained slab nobody used becomes the backyard you actually live in.', after:C+'2ed8f37342d74330.webp', before:C+'dcd0fc6bde619c1b.webp', btag:'Stained slab & plastic chairs', atag:'Stamped patio, pergola & fire pit' },
+];
+const services = [
+  { slug:'driveways', title:'Concrete Driveways', img:F+'driveway-stamped-border-street.webp', text:'Five inches every time, six on the approach, on compacted 21AA. Never four, never dirt.' },
+  { slug:'heated-driveways', title:'Heated Driveways', img:F+'heated-driveway-winter.webp', text:'Snow melts as it lands. Heating built into the slab before the pour, same five-inch spec.' },
+  { slug:'patios', title:'Stamped Concrete & Patios', img:C+'2ed8f37342d74330.webp', text:'Ashlar, cobblestone, and borders that look finished — on a slab built to hold up.' },
+  { slug:'approaches', title:'Driveway Approaches', img:F+'driveway-aerial-broom-finish.webp', text:'Six inches at the street where trucks and freeze-thaw do the most damage.' },
+  { slug:'flatwork', title:'Concrete Flatwork', img:F+'flatwork-commercial-joints.webp', text:'Clean joints and proper pitch. Water runs off, not in. Homes and commercial.' },
+  { slug:'patios', title:'Walkways & Steps', img:F+'walkway-exposed-aggregate-steps.webp', text:'Exposed aggregate and broom finishes, pitched so guests do not trip or slip.' },
+];
+const gallery = [
+  { img:F+'crew-pouring-driveway.webp', cap:'Poured over dirt, cracked by spring.', sub:'We grade and compact 21AA first. Never dirt, never sand.' },
+  { img:F+'heated-driveway-tubing.webp', cap:'Heating goes in before the pour.', sub:'Hydronic tubing laid over insulation on a Faber heated driveway.', photo:true },
+  { img:C+'38fc34fa7c7042eb.webp', cap:'The approach is the first thing they see.', sub:'Six inches at the street, five up the drive.' },
+  { img:C+'c0dbf700db68bc50.webp', cap:'A front walk that trips guests.', sub:'Proper pitch and finish, water runs off.' },
+  { img:F+'driveway-aerial-broom-finish.webp', cap:'Plain concrete, done right, still turns heads.', sub:'Broom finish on a five-inch slab.' },
+  { img:C+'e0cc9bbd1abdeca7.webp', cap:'Shoveling at 6 a.m. again.', sub:'A heated driveway melts snow as it lands.' },
+];
+const counties = ['Oakland County','Wayne County','Macomb County','Washtenaw County','Livingston County'];
+const rows = [
+  ['Slab thickness','5 inches, every time','4 inches, if you are lucky'],
+  ['Approach','6 inches at the street','Same thin slab to the curb'],
+  ['Base','Graded, compacted 21AA','Poured over dirt or sand'],
+  ['Finishers','25+ years finishing','Whoever was available'],
+  ['Contract','Written, before forming','Handshake and a text thread'],
+  ['Price','Middle of a quality bid','Cheapest today, replaced sooner'],
+];
+---
+
+<BaseLayout
+  title="Concrete Contractor in Metro Detroit | Faber Concrete"
+  description="Faber Concrete pours 5-inch driveways and 6-inch approaches on compacted 21AA across Metro Detroit. Written contract before forming. Call (810) 360-7385."
+  noindex={true}
+  faqs={HOMEPAGE_FAQS}
+>
+<div class="alt">
+  <!-- HERO -->
+  <section class="hero">
+    <img class="hero-bg" src="https://media.stokeleads.com/faberconcrete/faber-concrete-hero-driveway.avif" alt="Illustration of a finished stamped concrete driveway" fetchpriority="high" />
+    <div class="hero-shade"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Faber Concrete · Farmington Hills &amp; Metro Detroit</p>
+        <h1>The driveway that<br/>doesn't crack<br/><span>every winter.</span></h1>
+        <p class="lede">Five-inch slabs. Six-inch approaches. Compacted 21AA base — never dirt, never sand. Finishers with 25+ years, and a written contract before we form.</p>
+        <div class="spec-cards">
+          <div class="spec"><b>5&Prime;</b><span>Slab, every time.<br/>Never four.</span></div>
+          <div class="spec"><b>21AA</b><span>Compacted base.<br/>No dirt. No sand.</span></div>
+          <div class="spec"><b>25+</b><span>Years finishing<br/>concrete.</span></div>
+        </div>
+        <div class="hero-ba" >
+          <div class="ba-box" style="--pos:50%">
+            <img src={C+'a8b77cad3b6501df.webp'} alt="Illustration of a new seamless stamped concrete driveway at dusk" />
+            <img class="before" src={C+'before-three-car-driveway-v2.webp'} alt="Illustration of a cracked, heaved concrete driveway" />
+            <div class="ba-tag b"><b>BEFORE</b></div><div class="ba-tag a"><b>AFTER</b></div>
+            <div class="ba-line"></div><button class="ba-handle" type="button" aria-label="Drag to compare before and after">&#8660;</button>
+            <span class="ill">Illustration</span>
+          </div>
+          <p class="ba-cap">Drag the handle — heaved, cracked slab to a finished driveway. <a href="#before-after">See more &rarr;</a></p>
+        </div>
+      </div>
+      <div class="hero-form"><EstimateForm /></div>
+    </div>
+  </section>
+
+  <!-- SPEC STRIP -->
+  <div class="strip"><div class="wrap strip-grid">
+    <div><b>5&Prime; / 6&Prime;</b><span>Driveway / approach thickness</span></div>
+    <div><b>21AA</b><span>Graded &amp; compacted base</span></div>
+    <div><b>25+ years</b><span>Finishing experience</span></div>
+    <div><b>Written</b><span>Contract before forming</span></div>
+    <div><b>5 counties</b><span>Across Metro Detroit</span></div>
+  </div></div>
+
+  <!-- SERVICES -->
+  <section class="sec" id="services"><div class="wrap">
+    <div class="sec-head"><p class="eyebrow dark">What we pour</p><h2>Driveways, heated driveways,<br/>approaches, flatwork &amp; stamped</h2>
+    <p>One spec on every job: five-inch slab, compacted 21AA base, written contract. Not the cheapest bid — the best quality, priced in the middle.</p></div>
+    <div class="svc-grid">
+      {services.map(s => (
+        <a class="svc" href={`/services/${s.slug}/`}>
+          <img src={s.img} alt={`Illustration of ${s.title.toLowerCase()}`} loading="lazy" />
+          <span class="ill">Illustration</span>
+          <div class="svc-body"><h3>{s.title}</h3><p>{s.text}</p><span class="svc-cta">Explore the spec &rarr;</span></div>
+        </a>
+      ))}
+    </div>
+  </div></section>
+
+  <!-- BEFORE / AFTER -->
+  <section class="sec dark" id="before-after"><div class="wrap">
+    <div class="sec-head center"><p class="eyebrow">Before &amp; after</p><h2>Drag the handle.<br/>That is the difference a spec makes.</h2>
+    <p>Illustrations of the transformation — same house, same angle, old slab out and a five-inch Faber slab in.</p></div>
+    <div class="ba-wall">
+      {sliders.map(s => (
+        <article class="ba-card">
+          <h3>{s.title}</h3><p class="ba-sub">{s.sub}</p>
+          <div class="ba-box" style="--pos:52%">
+            <img src={s.after} alt={`Illustration after: ${s.atag}`} loading="lazy" />
+            <img class="before" src={s.before} alt={`Illustration before: ${s.btag}`} loading="lazy" />
+            <div class="ba-tag b"><b>BEFORE</b>{s.btag}</div>
+            <div class="ba-tag a"><b>AFTER</b>{s.atag}</div>
+            <div class="ba-line"></div><button class="ba-handle" type="button" aria-label={`Drag to compare before and after: ${s.title}`}>&#8660;</button>
+            <span class="ill">Illustration</span>
+          </div>
+          <input class="ba-range" type="range" min="4" max="96" value="52" aria-label={`Before and after slider: ${s.title}`} />
+          <p class="ba-spec">Spec: 5&Prime; slab · 6&Prime; approach · compacted 21AA base · written contract</p>
+        </article>
+      ))}
+    </div>
+  </div></section>
+
+  <!-- METHOD -->
+  <section class="sec" id="method"><div class="wrap">
+    <div class="sec-head center"><p class="eyebrow dark">The Faber method</p><h2>What is under your driveway<br/>decides how long it lasts</h2></div>
+    <figure class="method-fig">
+      <a href="https://faberconcrete.com/faber-concrete-methodology.webp" target="_blank" rel="noopener">
+        <img src="https://faberconcrete.com/faber-concrete-methodology.webp" alt="Faber Concrete methodology infographic: site prep, compacted 21AA base, forms and rebar, 5-inch slab, finish, cure and seal, control joints" loading="lazy" />
+      </a>
+      <figcaption>The Faber Concrete method, start to finish. Tap to enlarge.</figcaption>
+    </figure>
+    <div class="steps">
+      <div><b>1</b><h3>Site look</h3><p>Matt walks the site, checks coverage and drainage, and writes the estimate.</p></div>
+      <div><b>2</b><h3>Written contract</h3><p>Spec and price in writing before any forming starts. No surprises.</p></div>
+      <div><b>3</b><h3>Grade &amp; compact</h3><p>21AA base graded and compacted. Never poured over dirt or sand.</p></div>
+      <div><b>4</b><h3>Pour &amp; finish</h3><p>Five inches, six on the approach, finished by 25+ year finishers.</p></div>
+    </div>
+  </div></section>
+
+  <!-- COMPARISON -->
+  <section class="sec dark" id="compare"><div class="wrap">
+    <div class="sec-head center"><p class="eyebrow">Faber vs. the low bid</p><h2>The cheap bid costs twice</h2>
+    <p>The cheaper bid is usually four inches, often on sand. Here is where the money actually goes.</p></div>
+    <div class="vs">
+      <div class="vs-row vs-head"><span></span><b class="vs-faber">Faber Concrete</b><b>The low bid</b></div>
+      {rows.map(r => (<div class="vs-row"><span>{r[0]}</span><b class="vs-faber">&#10003; {r[1]}</b><span class="vs-low">{r[2]}</span></div>))}
+    </div>
+  </div></section>
+
+  <!-- GALLERY -->
+  <section class="sec" id="gallery"><div class="wrap">
+    <div class="sec-head"><p class="eyebrow dark">Gallery</p><h2>A driveway that holds up.<br/>A backyard you actually use.</h2></div>
+    <div class="gal-grid">
+      {gallery.map(g => (
+        <figure class="gal">
+          <img src={g.img} alt={g.photo ? g.sub : `Illustration: ${g.cap}`} loading="lazy" />
+          {!g.photo && <span class="ill">Illustration</span>}
+          <figcaption><b>{g.cap}</b><span>{g.sub}</span></figcaption>
+        </figure>
+      ))}
+    </div>
+  </div></section>
+
+  <!-- AREAS + FAQ -->
+  <section class="sec dark" id="areas"><div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Service area</p><h2>Pouring across Metro Detroit</h2>
+    <p>Based in Farmington Hills. Homes and commercial properties in select ZIP codes — send your address and we will confirm coverage.</p></div>
+    <div class="county-grid">
+      {counties.map(c => (<div class="county"><b>{c}</b><span>Driveways · Patios · Flatwork</span></div>))}
+    </div>
+    <div class="faq">
+      {HOMEPAGE_FAQS.map(f => (<details><summary>{f.q}</summary><p>{f.a}</p></details>))}
+    </div>
+  </div></section>
+
+  <!-- CTA -->
+  <section class="cta"><div class="wrap cta-grid">
+    <div><h2>Get the written estimate first.</h2><p>Site look, spec in writing, middle-of-quality-bid price. Call <a href="tel:8103607385">(810) 360-7385</a> or send the form.</p></div>
+    <div class="hero-form"><EstimateForm /></div>
+  </div></section>
+</div>
+
+<script>
+  document.querySelectorAll('.alt .ba-box').forEach((box) => {
+    const set = (clientX) => {
+      const r = box.getBoundingClientRect();
+      const pct = Math.min(96, Math.max(4, ((clientX - r.left) / r.width) * 100));
+      box.style.setProperty('--pos', pct + '%');
+      const range = box.parentElement.querySelector('.ba-range');
+      if (range) range.value = pct;
+    };
+    let down = false;
+    box.addEventListener('pointerdown', (e) => { down = true; box.setPointerCapture(e.pointerId); set(e.clientX); });
+    box.addEventListener('pointermove', (e) => { if (down) set(e.clientX); });
+    box.addEventListener('pointerup', () => { down = false; });
+    const range = box.parentElement.querySelector('.ba-range');
+    if (range) range.addEventListener('input', () => box.style.setProperty('--pos', range.value + '%'));
+  });
+</script>
+
+<style>
+  .alt { --deep:#1C2328; --accent:#C45C26; --gold:#D4A24C; --paper:#f6f2ec; font-family:'Open Sans',sans-serif; color:var(--deep); }
+  .alt h1,.alt h2,.alt h3 { font-family:'Oswald',sans-serif; text-transform:uppercase; line-height:1.05; }
+  .alt .wrap { max-width:1200px; margin:0 auto; padding:0 20px; }
+  .alt .eyebrow { color:var(--gold); font-weight:700; letter-spacing:.14em; text-transform:uppercase; font-size:12px; }
+  .alt .eyebrow.dark { color:var(--accent); }
+  .alt .ill { position:absolute; bottom:8px; left:10px; font-size:10px; color:rgba(255,255,255,.55); z-index:5; }
+  /* hero */
+  .alt .hero { position:relative; background:var(--deep); color:#fff; overflow:hidden; }
+  .alt .hero-bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .alt .hero-shade { position:absolute; inset:0; background:linear-gradient(90deg, rgba(28,35,40,.96), rgba(28,35,40,.82) 55%, rgba(28,35,40,.45)); }
+  .alt .hero-grid { position:relative; display:grid; grid-template-columns:1.15fr .85fr; gap:40px; padding:64px 20px 72px; align-items:start; }
+  .alt .hero h1 { font-size:clamp(40px,5.4vw,68px); margin:14px 0; }
+  .alt .hero h1 span { color:var(--accent); }
+  .alt .lede { font-size:17px; line-height:1.6; color:rgba(255,255,255,.88); max-width:560px; }
+  .alt .spec-cards { display:flex; gap:12px; margin:26px 0; flex-wrap:wrap; }
+  .alt .spec { background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.18); border-radius:12px; padding:14px 18px; }
+  .alt .spec b { font-family:'Oswald',sans-serif; font-size:30px; color:var(--gold); display:block; }
+  .alt .spec span { font-size:12.5px; color:rgba(255,255,255,.85); }
+  .alt .hero-ba { max-width:560px; }
+  .alt .ba-cap { font-size:13.5px; color:rgba(255,255,255,.85); margin-top:10px; }
+  .alt .ba-cap a { color:var(--gold); font-weight:700; }
+  /* before/after */
+  .alt .ba-box { position:relative; border-radius:14px; overflow:hidden; aspect-ratio:16/10; touch-action:none; cursor:ew-resize; background:#333; }
+  .alt .ba-box img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .alt .ba-box img.before { clip-path:inset(0 calc(100% - var(--pos)) 0 0); }
+  .alt .ba-tag { position:absolute; top:12px; z-index:4; background:rgba(28,35,40,.82); color:#fff; font-size:11px; padding:5px 9px; border-radius:6px; max-width:44%; }
+  .alt .ba-tag b { display:block; letter-spacing:.1em; color:var(--gold); }
+  .alt .ba-tag.b { left:12px; } .alt .ba-tag.a { right:12px; text-align:right; }
+  .alt .ba-line { position:absolute; top:0; bottom:0; left:var(--pos); width:3px; background:#fff; z-index:4; transform:translateX(-50%); box-shadow:0 0 12px rgba(0,0,0,.5); }
+  .alt .ba-handle { position:absolute; top:50%; left:var(--pos); transform:translate(-50%,-50%); z-index:5; width:44px; height:44px; border-radius:50%; border:none; background:var(--accent); color:#fff; font-size:18px; cursor:ew-resize; box-shadow:0 4px 16px rgba(0,0,0,.4); }
+  .alt .ba-range { width:100%; margin-top:12px; accent-color:var(--accent); }
+  /* strip */
+  .alt .strip { background:#fff; border-bottom:1px solid #e6ded2; }
+  .alt .strip-grid { display:grid; grid-template-columns:repeat(5,1fr); gap:16px; padding:22px 20px; text-align:center; }
+  .alt .strip b { font-family:'Oswald',sans-serif; font-size:22px; display:block; }
+  .alt .strip span { font-size:12px; color:#6b7280; }
+  /* sections */
+  .alt .sec { padding:76px 0; background:var(--paper); }
+  .alt .sec.dark { background:var(--deep); color:#fff; }
+  .alt .sec-head { max-width:760px; margin-bottom:38px; }
+  .alt .sec-head.center { margin-left:auto; margin-right:auto; text-align:center; }
+  .alt .sec-head h2 { font-size:clamp(30px,4vw,46px); margin:10px 0; }
+  .alt .sec-head p { color:inherit; opacity:.82; line-height:1.6; }
+  .alt .svc-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+  .alt .svc { position:relative; border-radius:16px; overflow:hidden; min-height:300px; display:flex; align-items:flex-end; color:#fff; text-decoration:none; }
+  .alt .svc img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .alt .svc-body { position:relative; z-index:2; padding:22px; background:linear-gradient(transparent, rgba(28,35,40,.92) 45%); width:100%; }
+  .alt .svc-body h3 { font-size:22px; margin-bottom:6px; }
+  .alt .svc-body p { font-size:13.5px; color:rgba(255,255,255,.88); line-height:1.5; }
+  .alt .svc-cta { color:var(--gold); font-weight:700; font-size:13px; }
+  .alt .ba-wall { display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+  .alt .ba-card:first-child { grid-column:1/-1; }
+  .alt .ba-card { background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.12); border-radius:16px; padding:20px; }
+  .alt .ba-card h3 { font-size:21px; } .alt .ba-sub { opacity:.8; font-size:14px; margin:6px 0 14px; }
+  .alt .ba-spec { font-size:12.5px; color:var(--gold); margin-top:10px; font-weight:600; }
+  .alt .method-fig { max-width:980px; margin:0 auto; }
+  .alt .method-fig img { width:100%; border-radius:16px; box-shadow:0 18px 50px rgba(0,0,0,.18); }
+  .alt .method-fig figcaption { text-align:center; font-size:13px; color:#6b7280; margin-top:12px; }
+  .alt .steps { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-top:44px; }
+  .alt .steps div { background:#fff; border-radius:14px; padding:22px; border:1px solid #e6ded2; }
+  .alt .steps b { font-family:'Oswald',sans-serif; font-size:30px; color:var(--accent); }
+  .alt .steps h3 { font-size:18px; margin:8px 0 6px; } .alt .steps p { font-size:13.5px; line-height:1.55; color:#4b5563; }
+  .alt .vs { max-width:900px; margin:0 auto; border:1px solid rgba(255,255,255,.15); border-radius:16px; overflow:hidden; }
+  .alt .vs-row { display:grid; grid-template-columns:1fr 1.4fr 1.4fr; gap:14px; padding:16px 20px; border-bottom:1px solid rgba(255,255,255,.1); font-size:14.5px; align-items:center; }
+  .alt .vs-row:last-child { border-bottom:none; }
+  .alt .vs-head { background:rgba(255,255,255,.06); font-family:'Oswald',sans-serif; text-transform:uppercase; }
+  .alt .vs-faber { color:#fff; } .alt .vs-head .vs-faber { color:var(--gold); }
+  .alt .vs-low { color:rgba(255,255,255,.55); }
+  .alt .gal-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+  .alt .gal { position:relative; border-radius:16px; overflow:hidden; margin:0; }
+  .alt .gal img { width:100%; aspect-ratio:4/3; object-fit:cover; display:block; }
+  .alt .gal figcaption { position:absolute; left:0; right:0; bottom:0; padding:34px 18px 16px; background:linear-gradient(transparent, rgba(28,35,40,.92)); color:#fff; }
+  .alt .gal figcaption b { display:block; font-family:'Oswald',sans-serif; text-transform:uppercase; font-size:16px; }
+  .alt .gal figcaption span { font-size:12.5px; color:rgba(255,255,255,.85); }
+  .alt .county-grid { display:grid; grid-template-columns:repeat(5,1fr); gap:14px; margin-bottom:48px; }
+  .alt .county { background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.12); border-radius:14px; padding:20px; }
+  .alt .county b { font-family:'Oswald',sans-serif; text-transform:uppercase; display:block; font-size:17px; }
+  .alt .county span { font-size:12px; opacity:.7; }
+  .alt .faq { max-width:820px; }
+  .alt .faq details { border-bottom:1px solid rgba(255,255,255,.14); padding:16px 0; }
+  .alt .faq summary { font-family:'Oswald',sans-serif; text-transform:uppercase; font-size:17px; cursor:pointer; }
+  .alt .faq p { opacity:.85; line-height:1.65; font-size:14.5px; margin-top:10px; }
+  .alt .cta { background:var(--accent); color:#fff; padding:72px 0; }
+  .alt .cta-grid { display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center; }
+  .alt .cta h2 { font-size:clamp(30px,4vw,46px); margin-bottom:12px; }
+  .alt .cta a { color:#fff; font-weight:700; }
+  @media (max-width:900px) {
+    .alt .hero-grid,.alt .cta-grid { grid-template-columns:1fr; }
+    .alt .svc-grid,.alt .gal-grid { grid-template-columns:1fr 1fr; }
+    .alt .ba-wall,.alt .steps { grid-template-columns:1fr; }
+    .alt .strip-grid { grid-template-columns:repeat(2,1fr); }
+    .alt .county-grid { grid-template-columns:1fr 1fr; }
+    .alt .vs-row { grid-template-columns:1fr; gap:4px; }
+  }
+  @media (max-width:560px) { .alt .svc-grid,.alt .gal-grid { grid-template-columns:1fr; } }
+</style>
+</BaseLayout>
