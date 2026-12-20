@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import EstimateForm from '../components/EstimateForm.astro';
-import { HOMEPAGE_FAQS } from '../data/site';
+import { HOMEPAGE_FAQS, REVIEWS, SITE } from '../data/site';
 
 const C = 'https://media.stokeleads.com/faberconcrete/alt/';
 const F = 'https://media.stokeleads.com/faberconcrete/gallery/';
@@ -53,8 +53,6 @@ const rows = [
         <p class="eyebrow">Faber Concrete · Farmington Hills &amp; Metro Detroit</p>
         <h1>The driveway that<br/>doesn't crack<br/><span>every winter.</span></h1>
         <p class="lede">Five-inch slabs. Six-inch approaches. Compacted 21AA base — never dirt, never sand. Finishers with 25+ years, and a written contract before we form.</p>
-        <div class="spec-cards">
-          <div class="spec"><b>5&Prime;</b><span>Slab, every time.<br/>Never four.</span></div>
           <div class="spec"><b>21AA</b><span>Compacted base.<br/>No dirt. No sand.</span></div>
           <div class="spec"><b>25+</b><span>Years finishing<br/>concrete.</span></div>
         </div>
@@ -147,6 +145,21 @@ const rows = [
     </div>
   </div></section>
 
+  <!-- REVIEWS -->
+  <section class="sec reviews" id="reviews"><div class="wrap">
+    <div class="sec-head center"><p class="eyebrow dark">Google reviews</p><h2>5.0 from {SITE.google.count} Google reviews</h2>
+    <p>Real reviews for Faber, shown verbatim from our Google Business Profile. <a href={SITE.google.profileUrl} target="_blank" rel="noopener noreferrer">View on Google Maps &rarr;</a></p></div>
+    <div class="rev-grid">
+      {REVIEWS.map(rev => (
+        <article class="rev">
+          <div class="rev-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>&ldquo;{rev.text}&rdquo;</p>
+          <footer><b>{rev.author}</b><span>Google &middot; {rev.date}</span></footer>
+        </article>
+      ))}
+    </div>
+  </div></section>
+
   <!-- GALLERY -->
   <section class="sec" id="gallery"><div class="wrap">
     <div class="sec-head"><p class="eyebrow dark">Gallery</p><h2>A driveway that holds up.<br/>A backyard you actually use.</h2></div>
@@ -213,10 +226,6 @@ const rows = [
   .alt .hero h1 { font-size:clamp(40px,5.4vw,68px); margin:14px 0; }
   .alt .hero h1 span { color:var(--accent); }
   .alt .lede { font-size:17px; line-height:1.6; color:rgba(255,255,255,.88); max-width:560px; }
-  .alt .spec-cards { display:flex; gap:12px; margin:26px 0; flex-wrap:wrap; }
-  .alt .spec { background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.18); border-radius:12px; padding:14px 18px; }
-  .alt .spec b { font-family:'Oswald',sans-serif; font-size:30px; color:var(--gold); display:block; }
-  .alt .spec span { font-size:12.5px; color:rgba(255,255,255,.85); }
   .alt .hero-ba { max-width:560px; }
   .alt .ba-cap { font-size:13.5px; color:rgba(255,255,255,.85); margin-top:10px; }
   .alt .ba-cap a { color:var(--gold); font-weight:700; }
@@ -267,6 +276,15 @@ const rows = [
   .alt .vs-head { background:rgba(255,255,255,.06); font-family:'Oswald',sans-serif; text-transform:uppercase; }
   .alt .vs-faber { color:#fff; } .alt .vs-head .vs-faber { color:var(--gold); }
   .alt .vs-low { color:rgba(255,255,255,.55); }
+
+  .alt .reviews { background:#fff; }
+  .alt .reviews .sec-head a { color:var(--accent); font-weight:700; }
+  .alt .rev-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
+  .alt .rev { background:var(--paper); border:1px solid #e6ded2; border-radius:16px; padding:24px; display:flex; flex-direction:column; }
+  .alt .rev-stars { color:var(--gold); letter-spacing:2px; margin-bottom:12px; }
+  .alt .rev p { font-size:14.5px; line-height:1.6; flex:1; }
+  .alt .rev footer { margin-top:18px; padding-top:14px; border-top:1px solid #e6ded2; display:flex; justify-content:space-between; gap:10px; font-size:12px; }
+  .alt .rev footer span { color:#6b7280; }
   .alt .gal-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
   .alt .gal { position:relative; border-radius:16px; overflow:hidden; margin:0; }
   .alt .gal img { width:100%; aspect-ratio:4/3; object-fit:cover; display:block; }
@@ -287,12 +305,12 @@ const rows = [
   .alt .cta a { color:#fff; font-weight:700; }
   @media (max-width:900px) {
     .alt .hero-grid,.alt .cta-grid { grid-template-columns:1fr; }
-    .alt .svc-grid,.alt .gal-grid { grid-template-columns:1fr 1fr; }
+    .alt .svc-grid,.alt .gal-grid,.alt .rev-grid { grid-template-columns:1fr 1fr; }
     .alt .ba-wall,.alt .steps { grid-template-columns:1fr; }
     .alt .strip-grid { grid-template-columns:repeat(2,1fr); }
     .alt .county-grid { grid-template-columns:1fr 1fr; }
     .alt .vs-row { grid-template-columns:1fr; gap:4px; }
   }
-  @media (max-width:560px) { .alt .svc-grid,.alt .gal-grid { grid-template-columns:1fr; } }
+  @media (max-width:560px) { .alt .svc-grid,.alt .gal-grid,.alt .rev-grid { grid-template-columns:1fr; } }
 </style>
 </BaseLayout>
