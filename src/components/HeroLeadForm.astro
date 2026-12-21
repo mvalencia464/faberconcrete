@@ -64,21 +64,12 @@ const owner = SITE.hero.ownerCard;
 
         <div class="hero-lead-form__field-row">
           <label class="hero-lead-form__label">
-            <span>Phone</span>
-            <input
-              class="hero-lead-form__field"
-              type="tel"
-              name="phone"
-              required
-              autocomplete="tel"
-            />
-          </label>
-          <label class="hero-lead-form__label">
-            <span>Email <em>(optional)</em></span>
+            <span>Email</span>
             <input
               class="hero-lead-form__field"
               type="email"
               name="email"
+              required
               autocomplete="email"
             />
           </label>
@@ -99,13 +90,6 @@ const owner = SITE.hero.ownerCard;
         </label>
       </div>
 
-      <label class="hero-lead-form__consent">
-        <input type="checkbox" name="consent_sms" required />
-        <span>
-          I agree to {SITE.name}'s <a href="/terms">Terms</a> and <a href="/policy">Privacy Policy</a>,
-          {SITE.formConsent}
-        </span>
-      </label>
     </div>
 
     <div class="hero-lead-form__footer">
