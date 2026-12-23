@@ -20,7 +20,8 @@ const cardMeta: Record<string, { badge: string; title: string }> = {
   'heated-driveways': { badge: 'Snow Melt + 5" Slab', title: 'Heated Driveways' },
   approaches: { badge: '6" Street Apron', title: 'Driveway Approaches' },
   flatwork: { badge: '5" Full Depth', title: 'Concrete Flatwork' },
-  patios: { badge: 'Decorative + Structural', title: 'Stamped Concrete & Pavers' }
+  patios: { badge: 'Decorative + Structural', title: 'Stamped Concrete & Pavers' },
+  'exposed-aggregate': { badge: 'Stone Finish + 5" Slab', title: 'Exposed Aggregate Concrete' }
 };
 const card = cardMeta[service.slug];
 const badge = card?.badge ?? 'Faber Concrete Spec';
@@ -97,6 +98,49 @@ const pageGallery = [
               </div>
             ))}
           </div>
+
+          {service.slug === 'exposed-aggregate' && (
+            <div class="bg-white rounded-2xl p-6 sm:p-8 border border-deep/10 shadow-sm overflow-x-auto">
+              <h2 class="font-display text-2xl font-bold uppercase text-deep mb-4">Exposed Aggregate vs. the Alternatives</h2>
+              <table class="w-full text-sm text-left min-w-[520px]">
+                <thead>
+                  <tr class="border-b border-deep/15 text-deep">
+                    <th class="py-2 pr-3 font-display uppercase">Finish</th>
+                    <th class="py-2 pr-3 font-display uppercase">Installed cost</th>
+                    <th class="py-2 pr-3 font-display uppercase">Upkeep</th>
+                    <th class="py-2 font-display uppercase">Cracking / movement</th>
+                  </tr>
+                </thead>
+                <tbody class="text-deep/85">
+                  <tr class="border-b border-deep/10 bg-surface">
+                    <td class="py-3 pr-3 font-bold text-deep">Exposed aggregate</td>
+                    <td class="py-3 pr-3">In the $20s / sq ft</td>
+                    <td class="py-3 pr-3">Reseal on a cycle; no joints to refill</td>
+                    <td class="py-3">One solid slab; rarely cracks on a proper base</td>
+                  </tr>
+                  <tr class="border-b border-deep/10">
+                    <td class="py-3 pr-3 font-bold text-deep">Pavers</td>
+                    <td class="py-3 pr-3">Around $20 / sq ft and up</td>
+                    <td class="py-3 pr-3">Refill joint sand, reseal every couple of years, re-level low spots</td>
+                    <td class="py-3">Pieces shift, sag, and wash out over time</td>
+                  </tr>
+                  <tr class="border-b border-deep/10">
+                    <td class="py-3 pr-3 font-bold text-deep">Stamped concrete</td>
+                    <td class="py-3 pr-3">Decorative range, priced at site look</td>
+                    <td class="py-3 pr-3">Reseal to protect color and release</td>
+                    <td class="py-3">One solid slab, same five-inch spec</td>
+                  </tr>
+                  <tr>
+                    <td class="py-3 pr-3 font-bold text-deep">Plain broom finish</td>
+                    <td class="py-3 pr-3">Lowest of the four</td>
+                    <td class="py-3 pr-3">Minimal</td>
+                    <td class="py-3">Decided by thickness and base, same as any slab</td>
+                  </tr>
+                </tbody>
+              </table>
+              <p class="text-xs text-muted mt-3">Comparing finishes? See <a href="/services/patios" class="underline font-semibold">stamped concrete &amp; pavers</a>, <a href="/services/driveways" class="underline font-semibold">driveways</a>, and <a href="/services/heated-driveways" class="underline font-semibold">heated driveways</a>.</p>
+            </div>
+          )}
 
           <div id="slab" class="bg-white rounded-2xl p-6 border border-deep/10 shadow-sm">
             <h2 class="font-display text-2xl font-bold uppercase text-deep mb-3">How the Slab Goes In</h2>

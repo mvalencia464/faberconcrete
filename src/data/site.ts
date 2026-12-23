@@ -79,6 +79,7 @@ export const SITE = {
     'Stamped concrete',
     'Concrete pavers',
     'Heated driveways',
+    'Exposed aggregate concrete',
     'Snow melt driveways',
     '5-inch concrete slabs',
     '6-inch driveway approaches',
@@ -400,6 +401,81 @@ export const SERVICES: ServiceItem[] = [
       {
         url: 'https://media.stokeleads.com/faberconcrete/faber-concrete-large-charcoal-tile.avif',
         alt: 'Illustration of a charcoal tile stamped concrete pattern.'
+      }
+    ]
+  },
+  {
+    slug: 'exposed-aggregate',
+    title: 'Exposed aggregate',
+    seoTitle: 'Exposed Aggregate Concrete Driveways in Metro Detroit | Faber Concrete',
+    seoDescription:
+      'Exposed aggregate driveways in Metro Detroit, poured five inches thick on compacted 21AA. The durable alternative to pavers, in the $20s per sq ft installed. Call (810) 360-7385.',
+    shortDescription:
+      'The driveway that outlasts pavers. One solid five-inch slab with the stone showing — no pieces to shift, sag, or re-sand.',
+    fullDescription:
+      'Exposed aggregate is the finish Matt recommends when a homeowner is choosing between pavers and concrete. It is one solid slab, five inches thick, with the small stone in the mix washed to the surface and sealed. There are no individual pieces to move, sag, or wash out, and no sand joints to refill. It costs more than plain concrete and lands in the same range as a paver driveway — with far less upkeep after.',
+    highlights: [
+      'One solid slab — nothing to shift or sag',
+      'Five inches, never four',
+      'Graded and compacted 21AA base',
+      'Two-tone borders and stamped accents'
+    ],
+    heroImage: {
+      url: 'https://media.stokeleads.com/faberconcrete/gallery/walkway-exposed-aggregate-steps.webp',
+      alt: 'Illustration of an exposed aggregate concrete walkway leading to front steps.'
+    },
+    sections: [
+      {
+        heading: 'Why Matt steers people off pavers',
+        body: 'Pavers look great the day they go in. Then Michigan gets to work. Individual pieces move. Low spots sag and hold water. Sand washes out of the joints and has to be refilled, and the surface wants sealing every couple of years to keep it looking right. Exposed aggregate skips all of that: it is a single poured slab, so there is nothing to shift, and the stone face is part of the concrete itself. In Matt\'s words, it is about as durable as concrete gets, and it rarely cracks when it is poured on a proper base.'
+      },
+      {
+        heading: 'What it costs, plainly',
+        body: 'Exposed aggregate runs in the $20s per square foot installed. The mix itself costs more per yard than standard concrete, and the job takes three trips instead of one — pour, come back to wash and cut, come back to seal. A paver driveway lands in the same money, around $20 a square foot and up, then keeps asking for maintenance. The sweet spot for this work is 1,500 square feet and up — a full driveway, or a driveway with walkways — though smaller sections can be priced at the site look. Not the cheapest bid, priced down the middle, written contract before anything is formed.'
+      },
+      {
+        heading: 'How it goes in: three trips',
+        body: 'First trip: the area is graded, 21AA is compacted across the whole base — never poured over dirt or sand — forms are set, and the exposed aggregate mix is poured, floated, and leveled at five inches, six on the approach. The slab cures a day or two. Second trip: the surface is power washed to expose the stone, then cut. Third trip: it is sealed. That wash-cut-seal sequence is what brings the stone out and locks the finish in, and it is why exposed aggregate costs more than a broom finish.'
+      },
+      {
+        heading: 'Design it how you want it',
+        body: 'The whole driveway can be exposed aggregate, or just sections of it. A common look is a traditional exposed aggregate field with a darker pigmented border — two tones of the same stone. It works as coping around a patio or pool, on sidewalks and front walks, and paired with stamped concrete accents. However you want it designed is how it gets poured; Matt specs the layout with you at the site look.'
+      },
+      {
+        heading: 'Book it in winter, pour it in spring',
+        body: 'Michigan flatwork stops when the ground freezes and picks back up around April. Estimates happen in January and February, and the spring schedule fills from those. If an exposed aggregate driveway is the plan for next year, winter is when to get the site look done and the written contract in hand — April and May pours go to the people who booked first.'
+      }
+    ],
+    faqs: [
+      {
+        q: 'Will my HOA approve exposed aggregate?',
+        a: 'Some neighborhoods restrict driveways to asphalt or pavers, so check your HOA rules before the site look. Exposed aggregate reads as a decorative stone finish rather than plain concrete, which helps in a lot of cases, but approval is the HOA\'s call. Bring the rules and Matt will spec to them.'
+      },
+      {
+        q: 'How much upkeep does it need?',
+        a: 'Far less than pavers. There are no sand joints to refill and no pieces to re-level. The sealer is the maintenance item — it protects the stone face and keeps the color rich, and it is renewed on a cycle Matt will walk you through for your slab.'
+      },
+      {
+        q: 'How does it handle Michigan winters and salt?',
+        a: 'It is poured on the same spec as every Faber driveway: five inches, six on the approach, graded and compacted 21AA underneath. That base drains water away instead of letting it sit under the slab and freeze. The sealed stone face also gives tires grip in wet and icy weather.'
+      },
+      {
+        q: 'Does exposed aggregate crack?',
+        a: 'Any concrete can crack, but a five-inch slab on a compacted 21AA base, cut and sealed properly, rarely does. Thickness and base are where cracking is decided — that is the whole Faber spec.'
+      },
+      {
+        q: 'Where do you work?',
+        a: 'Wayne, Oakland, Macomb, Washtenaw, and Livingston counties, homes and commercial properties. We work in select ZIP codes in each county — send your address and we will confirm coverage.'
+      }
+    ],
+    gallery: [
+      {
+        url: 'https://media.stokeleads.com/faberconcrete/gallery/walkway-exposed-aggregate-steps.webp',
+        alt: 'Illustration of an exposed aggregate concrete walkway leading to front steps.'
+      },
+      {
+        url: 'https://media.stokeleads.com/faberconcrete/gallery/finishes-broom-exposed-polished-salt.webp',
+        alt: 'Illustration of four concrete finishes: broom, exposed aggregate, polished trowel, and salt finish.'
       }
     ]
   }
