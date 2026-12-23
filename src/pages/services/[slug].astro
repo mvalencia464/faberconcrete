@@ -37,6 +37,7 @@ const pageGallery = [
   description={service.seoDescription}
   faqs={service.faqs}
   serviceName={service.title}
+  ogImage={service.slug === 'exposed-aggregate' ? 'https://media.stokeleads.com/faberconcrete/og-exposed-aggregate.jpg' : undefined}
   breadcrumbs={[
     { name: 'Home', url: SITE.url },
     { name: 'Services', url: `${SITE.url}/#services` },

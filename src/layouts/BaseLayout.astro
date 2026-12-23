@@ -14,6 +14,7 @@ interface Props {
   breadcrumbs?: { name: string; url: string }[];
   howTo?: boolean;
   serviceName?: string;
+  ogImage?: string;
 }
 
 const {
@@ -24,7 +25,8 @@ const {
   faqs = [],
   breadcrumbs = [],
   howTo = false,
-  serviceName
+  serviceName,
+  ogImage = 'https://media.stokeleads.com/faberconcrete/og.jpg'
 } = Astro.props;
 
 const canonicalUrl = new URL(canonicalPath, SITE.url).toString();
@@ -51,9 +53,9 @@ const canonicalUrl = new URL(canonicalPath, SITE.url).toString();
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
-    <meta property="og:image" content="https://media.stokeleads.com/faberconcrete/og.jpg" />
+    <meta property="og:image" content={ogImage} />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://media.stokeleads.com/faberconcrete/og.jpg" />
+    <meta name="twitter:image" content={ogImage} />
 
     <Schema faqs={faqs} breadcrumbs={breadcrumbs} howTo={howTo} serviceName={serviceName} />
   </head>
